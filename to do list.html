@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100h;
+        }
+        .app-container{
+            background-color: wheat;
+            padding: 20px;
+            border-radius: 1rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            text-align: center;
+
+        }
+        .todo-input{
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        #todo-input{
+            width: 75%;
+            padding: 10px;
+            border: 1px solid#ccc;
+            border-radius: 4px;
+        }
+        #add-todo-btn{
+            width: 20%;
+            padding: 10px;
+            border: none;
+            background-color: aqua;
+            
+            cursor: pointer;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <h1>my todo list</h1>
+        <div class="todo-input">
+            <input type="text" name="" id="todo-input">
+            <button id="add-todo-btn">add</button>
+            
+             
+
+        </div>
+         <ul id="todo-list"></ul>
+
+    </div>
+     <script src="todo.js"></script>
+</body>
+</html>
